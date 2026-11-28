@@ -336,6 +336,7 @@ A aplicação da Lei nº 14.133/2021 depende de o contratante estar submetido ao
 A alternativa AWS gera dependência operacional do provedor. Uma eventual saída exigiria:
 
 - **Tempo:** estimativa preliminar de 4 a 8 semanas para provisionar outro ambiente, migrar dados, configurar segurança, testar e realizar a virada.
+
 - **Dinheiro:** estimativa preliminar de R$ 15.000 a R$ 30.000 em esforço técnico e infraestrutura temporária, sem incluir eventuais multas ou custos contratuais.
 - **Trabalho técnico:** recriar máquinas e redes, adaptar automações, migrar banco e backups, revisar monitoramento, ajustar configurações e testar desempenho.
 - **O que tende a ser preservado:** aplicação React, API Node.js/Express e dados PostgreSQL, desde que sejam mantidos padrões portáveis e exportações testadas.
