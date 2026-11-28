@@ -1,0 +1,17 @@
+# Dependências
+node_modules/
+
+# Arquivos de lock (opcional - manter se quiser compartilhar a versão exata)
+# package-lock.json
+
+# Logs de depuração
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variáveis de ambiente
+.env
+
+# Build outputs
+/dist
+/.next
