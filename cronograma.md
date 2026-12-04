@@ -1,11 +1,5 @@
 # Cronograma de Desenvolvimento - Domus
 
-## Estado Atual do Projeto
-
-**Data:** 03/12/2026  
-**Branch Atual:** `feature/estrutura`  
-**Commits realizados:** 3 (na branch feature/estrutura)
-
 ### O Que Foi Concluído
 
 1. **README.md** - Documentação CIESA completa (Partes 1, 2 e Etapa 2)
